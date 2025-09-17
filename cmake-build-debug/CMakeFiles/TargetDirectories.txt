@@ -1,3 +1,0 @@
-C:/Users/Omara/CLionProjects/CMS PORJECt7/cmake-build-debug/CMakeFiles/CMS_PORJECt7.dir
-C:/Users/Omara/CLionProjects/CMS PORJECt7/cmake-build-debug/CMakeFiles/edit_cache.dir
-C:/Users/Omara/CLionProjects/CMS PORJECt7/cmake-build-debug/CMakeFiles/rebuild_cache.dir
